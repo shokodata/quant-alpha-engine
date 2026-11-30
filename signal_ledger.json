@@ -20261,13 +20261,13 @@
       "entry_z_reported": -2.363514801815196,
       "half_life_days": 1.492654183734416,
       "historical_sharpe": 1.2073397927455225,
-      "last_observed_market_timestamp": "2026-11-27T11:30:00-05:00",
-      "latest_pair_return": -0.008242658007812542,
-      "latest_z": 1.3547786195768505,
+      "last_observed_market_timestamp": "2026-11-30T15:30:00-05:00",
+      "latest_pair_return": -0.013299709004532537,
+      "latest_z": 0.9982337226231949,
       "market_timestamp": "2026-11-02T10:30:00-05:00",
       "max_adverse_return": -0.04187451797711043,
       "max_favorable_return": 0.0,
-      "observation_count": 30,
+      "observation_count": 31,
       "observations": [
         {
           "market_timestamp": "2026-11-02T15:30:00-05:00",
@@ -20508,6 +20508,14 @@
           "price_b": 42.529998779296875,
           "spread": -33.30176976011205,
           "z": 1.3547786195768505
+        },
+        {
+          "market_timestamp": "2026-11-30T15:30:00-05:00",
+          "pair_return_net_est": -0.013299709004532537,
+          "price_a": 328.3399963378906,
+          "price_b": 44.619998931884766,
+          "spread": -37.64449042735282,
+          "z": 0.9982337226231949
         }
       ],
       "pair_key": "DELL|HPE",
@@ -21809,13 +21817,13 @@
       "entry_z_reported": -2.6208566435229437,
       "half_life_days": 0.8776693306015444,
       "historical_sharpe": 1.7168164646806225,
-      "last_observed_market_timestamp": "2026-11-27T11:30:00-05:00",
-      "latest_pair_return": -0.041094904917457854,
-      "latest_z": -1.3243823861327173,
+      "last_observed_market_timestamp": "2026-11-30T15:30:00-05:00",
+      "latest_pair_return": -0.050456178503645095,
+      "latest_z": -1.3579955799950618,
       "market_timestamp": "2026-11-18T15:30:00-05:00",
       "max_adverse_return": -0.052851515732436447,
       "max_favorable_return": 0.0,
-      "observation_count": 8,
+      "observation_count": 9,
       "observations": [
         {
           "market_timestamp": "2026-11-19T15:30:00-05:00",
@@ -21880,6 +21888,14 @@
           "price_b": 83.0199966430664,
           "spread": 272.0748286630208,
           "z": -1.3243823861327173
+        },
+        {
+          "market_timestamp": "2026-11-30T15:30:00-05:00",
+          "pair_return_net_est": -0.050456178503645095,
+          "price_a": 271.239990234375,
+          "price_b": 82.4800033569336,
+          "spread": 269.3869482478292,
+          "z": -1.3579955799950618
         }
       ],
       "pair_key": "CI|CVS",
@@ -21907,13 +21923,13 @@
       "entry_z_reported": -2.559102339343894,
       "half_life_days": 0.8266049732321216,
       "historical_sharpe": 1.4589719125319758,
-      "last_observed_market_timestamp": "2026-11-27T11:30:00-05:00",
-      "latest_pair_return": -0.037105653092433945,
-      "latest_z": -1.3244779413117431,
+      "last_observed_market_timestamp": "2026-11-30T15:30:00-05:00",
+      "latest_pair_return": -0.04565913323685047,
+      "latest_z": -1.3616623371618863,
       "market_timestamp": "2026-11-18T15:30:00-05:00",
       "max_adverse_return": -0.047332248155610136,
       "max_favorable_return": 0.0,
-      "observation_count": 8,
+      "observation_count": 9,
       "observations": [
         {
           "market_timestamp": "2026-11-19T15:30:00-05:00",
@@ -21978,6 +21994,14 @@
           "price_b": 370.5950012207031,
           "spread": 307.3937840985969,
           "z": -1.3244779413117431
+        },
+        {
+          "market_timestamp": "2026-11-30T15:30:00-05:00",
+          "pair_return_net_est": -0.04565913323685047,
+          "price_a": 271.239990234375,
+          "price_b": 370.29998779296875,
+          "spread": 304.6671408934009,
+          "z": -1.3616623371618863
         }
       ],
       "pair_key": "CI|LH",
@@ -22071,13 +22095,13 @@
       "entry_z_reported": 3.108494380373765,
       "half_life_days": 0.5177963366159232,
       "historical_sharpe": 0.8653613561672332,
-      "last_observed_market_timestamp": "2026-11-27T11:30:00-05:00",
-      "latest_pair_return": -0.00467808085343688,
-      "latest_z": 3.197372961876468,
+      "last_observed_market_timestamp": "2026-11-30T15:30:00-05:00",
+      "latest_pair_return": -0.018523761156081963,
+      "latest_z": 3.2781375902287375,
       "market_timestamp": "2026-11-25T15:30:00-05:00",
-      "max_adverse_return": -0.011093810308072273,
+      "max_adverse_return": -0.018523761156081963,
       "max_favorable_return": 0.0,
-      "observation_count": 2,
+      "observation_count": 3,
       "observations": [
         {
           "market_timestamp": "2026-11-27T12:30:00-05:00",
@@ -22094,6 +22118,14 @@
           "price_b": 189.1649932861328,
           "spread": 28.08498666514828,
           "z": 3.197372961876468
+        },
+        {
+          "market_timestamp": "2026-11-30T15:30:00-05:00",
+          "pair_return_net_est": -0.018523761156081963,
+          "price_a": 145.74000549316406,
+          "price_b": 197.97999572753906,
+          "spread": 31.419920782818892,
+          "z": 3.2781375902287375
         }
       ],
       "pair_key": "KLAC|LRCX",
@@ -22121,13 +22153,13 @@
       "entry_z_reported": -2.8318594306228193,
       "half_life_days": 1.1387420093489657,
       "historical_sharpe": 1.4082245655577568,
-      "last_observed_market_timestamp": "2026-11-27T11:30:00-05:00",
-      "latest_pair_return": 0.006235125944814416,
-      "latest_z": -2.1671542027769264,
+      "last_observed_market_timestamp": "2026-11-30T15:30:00-05:00",
+      "latest_pair_return": 0.03351626667471228,
+      "latest_z": 0.4858030170913293,
       "market_timestamp": "2026-11-27T12:30:00-05:00",
       "max_adverse_return": 0.0,
-      "max_favorable_return": 0.006235125944814416,
-      "observation_count": 1,
+      "max_favorable_return": 0.03351626667471228,
+      "observation_count": 2,
       "observations": [
         {
           "market_timestamp": "2026-11-27T11:30:00-05:00",
@@ -22136,16 +22168,57 @@
           "price_b": 171.35000610351562,
           "spread": -22.967734411168763,
           "z": -2.1671542027769264
+        },
+        {
+          "market_timestamp": "2026-11-30T15:30:00-05:00",
+          "pair_return_net_est": 0.03351626667471228,
+          "price_a": 44.619998931884766,
+          "price_b": 169.0800018310547,
+          "spread": -20.010035811642723,
+          "z": 0.4858030170913293
         }
       ],
       "pair_key": "HPE|NTAP",
-      "resolution_reason": null,
-      "resolved_at_utc": null,
+      "resolution_reason": "abs(z) <= 0.5",
+      "resolved_at_utc": "2026-11-30T23:25:22.147919+00:00",
       "signal_id": "20261127T200024Z-HPE-NTAP-LONG",
-      "status": "OPEN",
+      "status": "CONVERGED",
       "stock_a": "HPE",
       "stock_b": "NTAP",
       "sub_industry": "Technology Hardware, Storage & Peripherals"
+    },
+    {
+      "action": "LONG SPREAD",
+      "beta": 0.01194289932477553,
+      "catalyst_context": "LEN: \u26a0\ufe0f Earnings 10.0h ago: Homebuilder Hovnanian Faces Earnings Test as Fed Eyes Hike\nNVR: No detected catalyst",
+      "catalyst_present": true,
+      "cointegration_p_value": 0.023340595037459437,
+      "created_at_utc": "2026-11-30T23:27:34.278594+00:00",
+      "entry_price_a": 82.27999877929688,
+      "entry_price_b": 5861.47998046875,
+      "entry_spread": 12.276933478371362,
+      "entry_spread_mean": 14.960639553585027,
+      "entry_spread_std": 0.9453645342966204,
+      "entry_z_recomputed": -2.8388055378134354,
+      "entry_z_reported": -2.8388055378134354,
+      "half_life_days": 0.9879568698735712,
+      "historical_sharpe": 1.018746685933089,
+      "last_observed_market_timestamp": "2026-11-30T15:30:00-05:00",
+      "latest_pair_return": 0.0,
+      "latest_z": -2.8388055378134354,
+      "market_timestamp": "2026-11-30T15:30:00-05:00",
+      "max_adverse_return": 0.0,
+      "max_favorable_return": 0.0,
+      "observation_count": 0,
+      "observations": [],
+      "pair_key": "LEN|NVR",
+      "resolution_reason": null,
+      "resolved_at_utc": null,
+      "signal_id": "20261130T232734Z-LEN-NVR-LONG",
+      "status": "OPEN",
+      "stock_a": "LEN",
+      "stock_b": "NVR",
+      "sub_industry": "Homebuilding"
     }
   ]
 }

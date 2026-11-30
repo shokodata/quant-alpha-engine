@@ -1,4 +1,41 @@
 {
-  "alerts": [],
-  "workflow_run_time": "2026-11-30T09:53:12.438216+00:00"
+  "alerts": [
+    {
+      "Stock A": "LEN",
+      "Stock B": "NVR",
+      "action": "LONG SPREAD",
+      "beta": 0.01194289932477553,
+      "catalyst_context": "LEN: \u26a0\ufe0f Earnings 10.0h ago: Homebuilder Hovnanian Faces Earnings Test as Fed Eyes Hike\nNVR: No detected catalyst",
+      "catalyst_present": true,
+      "delivery_status": "delivered",
+      "entry_z": -2.8388055378134354,
+      "half_life_days": 0.9879568698735712,
+      "historical_sharpe": 1.018746685933089,
+      "market_timestamp": "2026-11-30T15:30:00-05:00",
+      "p_value": 0.023340595037459437,
+      "price_a": 82.27999877929688,
+      "price_b": 5861.47998046875,
+      "signal_id": "20261130T232734Z-LEN-NVR-LONG",
+      "workflow_run_time": "2026-11-30T23:25:20.867140+00:00"
+    },
+    {
+      "Stock A": "KLAC",
+      "Stock B": "LRCX",
+      "action": "SHORT SPREAD",
+      "beta": 0.5540682800357497,
+      "catalyst_context": "KLAC: \u26a0\ufe0f Guidance 2.7h ago: KLA (KLAC) Raises Chip Equipment Market Outlook as Advanced Packaging Revenue Surges; \u26a0\ufe0f Earnings 5.3h ago: Is KLA (KLAC) Priced About Right For Its Earnings?\nLRCX: No detected catalyst",
+      "catalyst_present": true,
+      "delivery_status": "delivered",
+      "entry_z": 3.2038140443096457,
+      "half_life_days": 2.4425869650868797,
+      "historical_sharpe": 0.9905731154945568,
+      "market_timestamp": "2026-11-30T15:30:00-05:00",
+      "p_value": 0.015712084557308714,
+      "price_a": 145.74000549316406,
+      "price_b": 197.97999572753906,
+      "signal_id": "20261125T234048Z-KLAC-LRCX-SHORT",
+      "workflow_run_time": "2026-11-30T23:25:20.867140+00:00"
+    }
+  ],
+  "workflow_run_time": "2026-11-30T23:25:20.867140+00:00"
 }
