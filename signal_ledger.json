@@ -21849,13 +21849,13 @@
       "entry_z_reported": -2.6208566435229437,
       "half_life_days": 0.8776693306015444,
       "historical_sharpe": 1.7168164646806225,
-      "last_observed_market_timestamp": "2026-12-08T15:30:00-05:00",
-      "latest_pair_return": -0.06312795631933941,
-      "latest_z": -0.9599977221732419,
+      "last_observed_market_timestamp": "2026-12-09T15:30:00-05:00",
+      "latest_pair_return": -0.06185399747583883,
+      "latest_z": -0.8349256572542721,
       "market_timestamp": "2026-11-18T15:30:00-05:00",
       "max_adverse_return": -0.06441163228377132,
       "max_favorable_return": 0.0,
-      "observation_count": 18,
+      "observation_count": 19,
       "observations": [
         {
           "market_timestamp": "2026-11-19T15:30:00-05:00",
@@ -22000,6 +22000,14 @@
           "price_b": 83.30000305175781,
           "spread": 265.74853055787713,
           "z": -0.9599977221732419
+        },
+        {
+          "market_timestamp": "2026-12-09T15:30:00-05:00",
+          "pair_return_net_est": -0.06185399747583883,
+          "price_a": 267.9949951171875,
+          "price_b": 83.70999908447266,
+          "spread": 266.114319357198,
+          "z": -0.8349256572542721
         }
       ],
       "pair_key": "CI|CVS",
@@ -22027,13 +22035,13 @@
       "entry_z_reported": -2.559102339343894,
       "half_life_days": 0.8266049732321216,
       "historical_sharpe": 1.4589719125319758,
-      "last_observed_market_timestamp": "2026-12-08T15:30:00-05:00",
-      "latest_pair_return": -0.05309586110821457,
-      "latest_z": -0.8845859929113008,
+      "last_observed_market_timestamp": "2026-12-09T15:30:00-05:00",
+      "latest_pair_return": -0.05119454991079029,
+      "latest_z": -0.7380950324651431,
       "market_timestamp": "2026-11-18T15:30:00-05:00",
       "max_adverse_return": -0.05689283117148878,
       "max_favorable_return": 0.0,
-      "observation_count": 18,
+      "observation_count": 19,
       "observations": [
         {
           "market_timestamp": "2026-11-19T15:30:00-05:00",
@@ -22178,6 +22186,14 @@
           "price_b": 384.1400146484375,
           "spread": 302.2964913826772,
           "z": -0.8845859929113008
+        },
+        {
+          "market_timestamp": "2026-12-09T15:30:00-05:00",
+          "pair_return_net_est": -0.05119454991079029,
+          "price_a": 267.9949951171875,
+          "price_b": 386.70001220703125,
+          "spread": 302.90258354281434,
+          "z": -0.7380950324651431
         }
       ],
       "pair_key": "CI|LH",
@@ -22271,13 +22287,13 @@
       "entry_z_reported": 3.108494380373765,
       "half_life_days": 0.5177963366159232,
       "historical_sharpe": 0.8653613561672332,
-      "last_observed_market_timestamp": "2026-12-08T15:30:00-05:00",
-      "latest_pair_return": -0.014822215580361415,
-      "latest_z": 0.8841687974178783,
+      "last_observed_market_timestamp": "2026-12-09T15:30:00-05:00",
+      "latest_pair_return": -0.024541070026988257,
+      "latest_z": 1.298572887647753,
       "market_timestamp": "2026-11-25T15:30:00-05:00",
       "max_adverse_return": -0.02525712922103305,
       "max_favorable_return": 0.0,
-      "observation_count": 12,
+      "observation_count": 13,
       "observations": [
         {
           "market_timestamp": "2026-11-27T12:30:00-05:00",
@@ -22374,6 +22390,14 @@
           "price_b": 188.9600067138672,
           "spread": 30.528349523136924,
           "z": 0.8841687974178783
+        },
+        {
+          "market_timestamp": "2026-12-09T15:30:00-05:00",
+          "pair_return_net_est": -0.024541070026988257,
+          "price_a": 143.5399932861328,
+          "price_b": 191.66000366210938,
+          "spread": 32.86927742052154,
+          "z": 1.298572887647753
         }
       ],
       "pair_key": "KLAC|LRCX",
@@ -22451,13 +22475,13 @@
       "entry_z_reported": -2.8388055378134354,
       "half_life_days": 0.9879568698735712,
       "historical_sharpe": 1.018746685933089,
-      "last_observed_market_timestamp": "2026-12-08T15:30:00-05:00",
-      "latest_pair_return": -0.00825720941301133,
-      "latest_z": -1.3701463973395998,
+      "last_observed_market_timestamp": "2026-12-09T15:30:00-05:00",
+      "latest_pair_return": 0.0018805740734887508,
+      "latest_z": -0.4053273671498266,
       "market_timestamp": "2026-11-30T15:30:00-05:00",
       "max_adverse_return": -0.009517690121919081,
-      "max_favorable_return": 0.0,
-      "observation_count": 9,
+      "max_favorable_return": 0.0018805740734887508,
+      "observation_count": 10,
       "observations": [
         {
           "market_timestamp": "2026-12-01T10:30:00-05:00",
@@ -22530,13 +22554,21 @@
           "price_b": 5448.2001953125,
           "spread": 11.23269661791825,
           "z": -1.3701463973395998
+        },
+        {
+          "market_timestamp": "2026-12-09T15:30:00-05:00",
+          "pair_return_net_est": 0.0018805740734887508,
+          "price_a": 79.23999786376953,
+          "price_b": 5565.10498046875,
+          "spread": 12.776509350224359,
+          "z": -0.4053273671498266
         }
       ],
       "pair_key": "LEN|NVR",
-      "resolution_reason": null,
-      "resolved_at_utc": null,
+      "resolution_reason": "abs(z) <= 0.5",
+      "resolved_at_utc": "2026-12-09T21:01:57.736443+00:00",
       "signal_id": "20261130T232734Z-LEN-NVR-LONG",
-      "status": "OPEN",
+      "status": "CONVERGED",
       "stock_a": "LEN",
       "stock_b": "NVR",
       "sub_industry": "Homebuilding"
@@ -22557,13 +22589,13 @@
       "entry_z_reported": -3.543909792327323,
       "half_life_days": 1.5639063983796349,
       "historical_sharpe": 1.688396721272746,
-      "last_observed_market_timestamp": "2026-12-08T15:30:00-05:00",
-      "latest_pair_return": -0.020084119442857637,
-      "latest_z": -1.7956349181101108,
+      "last_observed_market_timestamp": "2026-12-09T15:30:00-05:00",
+      "latest_pair_return": -0.026955357761220017,
+      "latest_z": -1.7821288243322613,
       "market_timestamp": "2026-12-01T10:30:00-05:00",
-      "max_adverse_return": -0.020084119442857637,
+      "max_adverse_return": -0.026955357761220017,
       "max_favorable_return": 0.0,
-      "observation_count": 8,
+      "observation_count": 9,
       "observations": [
         {
           "market_timestamp": "2026-12-01T15:30:00-05:00",
@@ -22628,6 +22660,14 @@
           "price_b": 48.7400016784668,
           "spread": 10.746489857330694,
           "z": -1.7956349181101108
+        },
+        {
+          "market_timestamp": "2026-12-09T15:30:00-05:00",
+          "pair_return_net_est": -0.026955357761220017,
+          "price_a": 32.07500076293945,
+          "price_b": 48.154998779296875,
+          "spread": 10.365226933622036,
+          "z": -1.7821288243322613
         }
       ],
       "pair_key": "GIS|MKC",
