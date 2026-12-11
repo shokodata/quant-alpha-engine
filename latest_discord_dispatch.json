@@ -1,4 +1,23 @@
 {
-  "alerts": [],
-  "workflow_run_time": "2026-12-10T09:40:15.588065+00:00"
+  "alerts": [
+    {
+      "Stock A": "FTV",
+      "Stock B": "XYL",
+      "action": "LONG SPREAD",
+      "beta": 0.37500588508932825,
+      "catalyst_context": "FTV: No detected catalyst\nXYL: No detected catalyst",
+      "catalyst_present": false,
+      "delivery_status": "delivered",
+      "entry_z": -2.698562320334174,
+      "half_life_days": 1.8631237169840031,
+      "historical_sharpe": 1.868813437683269,
+      "market_timestamp": "2026-12-10T15:30:00-05:00",
+      "p_value": 0.01963325982537556,
+      "price_a": 63.939998626708984,
+      "price_b": 96.08999633789062,
+      "signal_id": "20261211T033302Z-FTV-XYL-LONG",
+      "workflow_run_time": "2026-12-11T03:30:16.720922+00:00"
+    }
+  ],
+  "workflow_run_time": "2026-12-11T03:30:16.720922+00:00"
 }
