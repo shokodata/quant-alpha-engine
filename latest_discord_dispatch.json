@@ -4,20 +4,20 @@
       "Stock A": "CI",
       "Stock B": "DGX",
       "action": "LONG SPREAD",
-      "beta": -0.8987435770396428,
-      "catalyst_context": "CI: \u26a0\ufe0f Guidance 21.9h ago: Cigna Expects to Reaffirm Full-Year 2026 Adjusted Earnings Guidance of at Least $30.60 per Share\nDGX: No detected catalyst",
+      "beta": -0.8987435770396431,
+      "catalyst_context": "CI: \u26a0\ufe0f Guidance 37.7h ago: Cigna Expects to Reaffirm Full-Year 2026 Adjusted Earnings Guidance of at Least $30.60 per Share\nDGX: No detected catalyst",
       "catalyst_present": true,
       "delivery_status": "delivered",
-      "entry_z": -2.4828248620723605,
-      "half_life_days": 0.7899711659369496,
-      "historical_sharpe": 1.558553052239627,
+      "entry_z": -2.4828248620723583,
+      "half_life_days": 0.7899711659369505,
+      "historical_sharpe": 1.5585533953386115,
       "market_timestamp": "2026-12-11T15:30:00-05:00",
-      "p_value": 0.037762245877922575,
+      "p_value": 0.037762324020987226,
       "price_a": 258.92999267578125,
       "price_b": 264.3699951171875,
       "signal_id": "20261211T205822Z-CI-DGX-LONG",
-      "workflow_run_time": "2026-12-12T11:08:13.062970+00:00"
+      "workflow_run_time": "2026-12-13T02:56:40.024933+00:00"
     }
   ],
-  "workflow_run_time": "2026-12-12T11:08:13.062970+00:00"
+  "workflow_run_time": "2026-12-13T02:56:40.024933+00:00"
 }
