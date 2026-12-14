@@ -10,14 +10,14 @@
       "delivery_status": "delivered",
       "entry_z": -2.4828248620723605,
       "half_life_days": 0.7899711659369496,
-      "historical_sharpe": 1.5585537157186182,
+      "historical_sharpe": 1.5585545034689927,
       "market_timestamp": "2026-12-11T15:30:00-05:00",
-      "p_value": 0.037762328580918776,
+      "p_value": 0.03776223066564702,
       "price_a": 258.92999267578125,
       "price_b": 264.3699951171875,
       "signal_id": "20261211T205822Z-CI-DGX-LONG",
-      "workflow_run_time": "2026-12-13T17:45:53.226629+00:00"
+      "workflow_run_time": "2026-12-14T07:56:17.471653+00:00"
     }
   ],
-  "workflow_run_time": "2026-12-13T17:45:53.226629+00:00"
+  "workflow_run_time": "2026-12-14T07:56:17.471653+00:00"
 }
