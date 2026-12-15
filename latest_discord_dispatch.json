@@ -2,22 +2,40 @@
   "alerts": [
     {
       "Stock A": "CI",
+      "Stock B": "LH",
+      "action": "LONG SPREAD",
+      "beta": -0.32718339330914226,
+      "catalyst_context": "CI: No detected catalyst\nLH: No detected catalyst",
+      "catalyst_present": false,
+      "delivery_status": "delivered",
+      "entry_z": -2.8222526079655768,
+      "half_life_days": 1.1550555413137467,
+      "historical_sharpe": 1.7370917456010508,
+      "market_timestamp": "2026-12-14T15:30:00-05:00",
+      "p_value": 0.04239541024636347,
+      "price_a": 255.41000366210938,
+      "price_b": 375.29998779296875,
+      "signal_id": "20261118T220138Z-CI-LH-LONG",
+      "workflow_run_time": "2026-12-15T05:10:45.204897+00:00"
+    },
+    {
+      "Stock A": "CI",
       "Stock B": "DGX",
       "action": "LONG SPREAD",
-      "beta": -0.8987435770396428,
+      "beta": -0.3550722941053857,
       "catalyst_context": "CI: No detected catalyst\nDGX: No detected catalyst",
       "catalyst_present": false,
       "delivery_status": "delivered",
-      "entry_z": -2.4828248620723605,
-      "half_life_days": 0.7899711659369496,
-      "historical_sharpe": 1.5585545034689927,
-      "market_timestamp": "2026-12-11T15:30:00-05:00",
-      "p_value": 0.03776223066564702,
-      "price_a": 258.92999267578125,
-      "price_b": 264.3699951171875,
+      "entry_z": -2.90852156771002,
+      "half_life_days": 1.427707658992116,
+      "historical_sharpe": 1.5773890393778893,
+      "market_timestamp": "2026-12-14T15:30:00-05:00",
+      "p_value": 0.04687632471420355,
+      "price_a": 255.41000366210938,
+      "price_b": 262.5400085449219,
       "signal_id": "20261211T205822Z-CI-DGX-LONG",
-      "workflow_run_time": "2026-12-14T07:56:17.471653+00:00"
+      "workflow_run_time": "2026-12-15T05:10:45.204897+00:00"
     }
   ],
-  "workflow_run_time": "2026-12-14T07:56:17.471653+00:00"
+  "workflow_run_time": "2026-12-15T05:10:45.204897+00:00"
 }

@@ -21849,13 +21849,13 @@
       "entry_z_reported": -2.6208566435229437,
       "half_life_days": 0.8776693306015444,
       "historical_sharpe": 1.7168164646806225,
-      "last_observed_market_timestamp": "2026-12-11T15:30:00-05:00",
-      "latest_pair_return": -0.09242627117903797,
-      "latest_z": -1.9122887604110865,
+      "last_observed_market_timestamp": "2026-12-14T15:30:00-05:00",
+      "latest_pair_return": -0.10537010010649964,
+      "latest_z": -2.6114165994274257,
       "market_timestamp": "2026-11-18T15:30:00-05:00",
-      "max_adverse_return": -0.09242627117903797,
+      "max_adverse_return": -0.10537010010649964,
       "max_favorable_return": 0.0,
-      "observation_count": 21,
+      "observation_count": 22,
       "observations": [
         {
           "market_timestamp": "2026-11-19T15:30:00-05:00",
@@ -22024,6 +22024,14 @@
           "price_b": 80.29000091552734,
           "spread": 257.33617448426554,
           "z": -1.9122887604110865
+        },
+        {
+          "market_timestamp": "2026-12-14T15:30:00-05:00",
+          "pair_return_net_est": -0.10537010010649964,
+          "price_a": 255.41000366210938,
+          "price_b": 79.69000244140625,
+          "spread": 253.61964339996408,
+          "z": -2.6114165994274257
         }
       ],
       "pair_key": "CI|CVS",
@@ -22051,13 +22059,13 @@
       "entry_z_reported": -2.559102339343894,
       "half_life_days": 0.8266049732321216,
       "historical_sharpe": 1.4589719125319758,
-      "last_observed_market_timestamp": "2026-12-11T15:30:00-05:00",
-      "latest_pair_return": -0.08118708252621618,
-      "latest_z": -1.9349505521287484,
+      "last_observed_market_timestamp": "2026-12-14T15:30:00-05:00",
+      "latest_pair_return": -0.09390191124188967,
+      "latest_z": -2.7010947189317926,
       "market_timestamp": "2026-11-18T15:30:00-05:00",
-      "max_adverse_return": -0.08118708252621618,
+      "max_adverse_return": -0.09390191124188967,
       "max_favorable_return": 0.0,
-      "observation_count": 21,
+      "observation_count": 22,
       "observations": [
         {
           "market_timestamp": "2026-11-19T15:30:00-05:00",
@@ -22226,6 +22234,14 @@
           "price_b": 378.8800048828125,
           "spread": 293.34168740677165,
           "z": -1.9349505521287484
+        },
+        {
+          "market_timestamp": "2026-12-14T15:30:00-05:00",
+          "pair_return_net_est": -0.09390191124188967,
+          "price_a": 255.41000366210938,
+          "price_b": 375.29998779296875,
+          "spread": 289.28850662684636,
+          "z": -2.7010947189317926
         }
       ],
       "pair_key": "CI|LH",
@@ -22319,13 +22335,13 @@
       "entry_z_reported": 3.108494380373765,
       "half_life_days": 0.5177963366159232,
       "historical_sharpe": 0.8653613561672332,
-      "last_observed_market_timestamp": "2026-12-11T15:30:00-05:00",
-      "latest_pair_return": -0.04051202863669534,
-      "latest_z": 1.7276851410665746,
+      "last_observed_market_timestamp": "2026-12-14T15:30:00-05:00",
+      "latest_pair_return": -0.03125376334175022,
+      "latest_z": 1.0777914504738169,
       "market_timestamp": "2026-11-25T15:30:00-05:00",
       "max_adverse_return": -0.04051202863669534,
       "max_favorable_return": 0.0,
-      "observation_count": 15,
+      "observation_count": 16,
       "observations": [
         {
           "market_timestamp": "2026-11-27T12:30:00-05:00",
@@ -22446,6 +22462,14 @@
           "price_b": 182.7899932861328,
           "spread": 36.71611582753303,
           "z": 1.7276851410665746
+        },
+        {
+          "market_timestamp": "2026-12-14T15:30:00-05:00",
+          "pair_return_net_est": -0.03125376334175022,
+          "price_a": 135.22500610351562,
+          "price_b": 174.4600067138672,
+          "spread": 34.48612754760288,
+          "z": 1.0777914504738169
         }
       ],
       "pair_key": "KLAC|LRCX",
@@ -22637,13 +22661,13 @@
       "entry_z_reported": -3.543909792327323,
       "half_life_days": 1.5639063983796349,
       "historical_sharpe": 1.688396721272746,
-      "last_observed_market_timestamp": "2026-12-11T15:30:00-05:00",
-      "latest_pair_return": -0.03843625225619677,
-      "latest_z": -1.6958103402187623,
+      "last_observed_market_timestamp": "2026-12-14T15:30:00-05:00",
+      "latest_pair_return": -0.04310686637613013,
+      "latest_z": -1.6234825824132522,
       "market_timestamp": "2026-12-01T10:30:00-05:00",
-      "max_adverse_return": -0.03843625225619677,
+      "max_adverse_return": -0.04310686637613013,
       "max_favorable_return": 0.0,
-      "observation_count": 11,
+      "observation_count": 12,
       "observations": [
         {
           "market_timestamp": "2026-12-01T15:30:00-05:00",
@@ -22732,6 +22756,14 @@
           "price_b": 48.5,
           "spread": 9.728189008413135,
           "z": -1.6958103402187623
+        },
+        {
+          "market_timestamp": "2026-12-14T15:30:00-05:00",
+          "pair_return_net_est": -0.04310686637613013,
+          "price_a": 31.420000076293945,
+          "price_b": 48.689998626708984,
+          "spread": 9.469031646613885,
+          "z": -1.6234825824132522
         }
       ],
       "pair_key": "GIS|MKC",
@@ -22833,13 +22865,13 @@
       "entry_z_reported": -2.698562320334174,
       "half_life_days": 1.8631237169840031,
       "historical_sharpe": 1.868813437683269,
-      "last_observed_market_timestamp": "2026-12-11T15:30:00-05:00",
-      "latest_pair_return": -0.00039979153077934933,
-      "latest_z": -2.1220898953391014,
+      "last_observed_market_timestamp": "2026-12-14T15:30:00-05:00",
+      "latest_pair_return": -0.007376454800928051,
+      "latest_z": -2.381707892409028,
       "market_timestamp": "2026-12-10T15:30:00-05:00",
-      "max_adverse_return": -0.00039979153077934933,
+      "max_adverse_return": -0.007376454800928051,
       "max_favorable_return": 0.0,
-      "observation_count": 1,
+      "observation_count": 2,
       "observations": [
         {
           "market_timestamp": "2026-12-11T15:30:00-05:00",
@@ -22848,6 +22880,14 @@
           "price_b": 96.33000183105469,
           "spread": 28.005679656106693,
           "z": -2.1220898953391014
+        },
+        {
+          "market_timestamp": "2026-12-14T15:30:00-05:00",
+          "pair_return_net_est": -0.007376454800928051,
+          "price_a": 62.84000015258789,
+          "price_b": 94.75,
+          "spread": 27.308192540374037,
+          "z": -2.381707892409028
         }
       ],
       "pair_key": "FTV|XYL",
@@ -22875,14 +22915,23 @@
       "entry_z_reported": -2.4401908825352168,
       "half_life_days": 0.7845863152363295,
       "historical_sharpe": 1.5572288764130524,
-      "last_observed_market_timestamp": "2026-12-11T15:30:00-05:00",
-      "latest_pair_return": 0.0,
-      "latest_z": -2.459668588013932,
+      "last_observed_market_timestamp": "2026-12-14T15:30:00-05:00",
+      "latest_pair_return": -0.012287455569076665,
+      "latest_z": -3.0323402555953654,
       "market_timestamp": "2026-12-11T15:30:00-05:00",
-      "max_adverse_return": 0.0,
+      "max_adverse_return": -0.012287455569076665,
       "max_favorable_return": 0.0,
-      "observation_count": 0,
-      "observations": [],
+      "observation_count": 1,
+      "observations": [
+        {
+          "market_timestamp": "2026-12-14T15:30:00-05:00",
+          "pair_return_net_est": -0.012287455569076665,
+          "price_a": 255.41000366210938,
+          "price_b": 262.5400085449219,
+          "spread": 491.9629852870244,
+          "z": -3.0323402555953654
+        }
+      ],
       "pair_key": "CI|DGX",
       "resolution_reason": null,
       "resolved_at_utc": null,
