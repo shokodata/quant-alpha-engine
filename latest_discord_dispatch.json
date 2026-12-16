@@ -1,23 +1,4 @@
 {
-  "alerts": [
-    {
-      "Stock A": "EQT",
-      "Stock B": "TPL",
-      "action": "LONG SPREAD",
-      "beta": 0.08999004463836943,
-      "catalyst_context": "EQT: No detected catalyst\nTPL: No detected catalyst",
-      "catalyst_present": false,
-      "delivery_status": "delivered",
-      "entry_z": -2.4821372032989815,
-      "half_life_days": 3.857527914034068,
-      "historical_sharpe": 1.2943274409506775,
-      "market_timestamp": "2026-12-15T15:30:00-05:00",
-      "p_value": 0.026063461979005005,
-      "price_a": 46.38999938964844,
-      "price_b": 256.6099853515625,
-      "signal_id": "20261216T011551Z-EQT-TPL-LONG",
-      "workflow_run_time": "2026-12-16T12:27:35.826638+00:00"
-    }
-  ],
-  "workflow_run_time": "2026-12-16T12:27:35.826638+00:00"
+  "alerts": [],
+  "workflow_run_time": "2026-12-16T21:45:26.394397+00:00"
 }
