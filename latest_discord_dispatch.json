@@ -1,4 +1,23 @@
 {
-  "alerts": [],
-  "workflow_run_time": "2026-12-17T09:53:13.417335+00:00"
+  "alerts": [
+    {
+      "Stock A": "FOX",
+      "Stock B": "FOXA",
+      "action": "LONG SPREAD",
+      "beta": 0.8996234289420805,
+      "catalyst_context": "FOX: \u26a0\ufe0f Major News 25.3h ago: Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls\nFOXA: \u26a0\ufe0f Major News 25.3h ago: Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
+      "catalyst_present": true,
+      "delivery_status": "delivered",
+      "entry_z": -3.2045051257426014,
+      "half_life_days": 0.19506968554461715,
+      "historical_sharpe": 1.1761957312049902,
+      "market_timestamp": "2026-12-17T11:30:00-05:00",
+      "p_value": 0.009716538086327957,
+      "price_a": 61.494998931884766,
+      "price_b": 69.1500015258789,
+      "signal_id": "20261217T163940Z-FOX-FOXA-LONG",
+      "workflow_run_time": "2026-12-17T16:36:49.379702+00:00"
+    }
+  ],
+  "workflow_run_time": "2026-12-17T16:36:49.379702+00:00"
 }
