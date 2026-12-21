@@ -21849,13 +21849,13 @@
       "entry_z_reported": -2.6208566435229437,
       "half_life_days": 0.8776693306015444,
       "historical_sharpe": 1.7168164646806225,
-      "last_observed_market_timestamp": "2026-12-18T15:30:00-05:00",
-      "latest_pair_return": -0.10747742104394074,
-      "latest_z": -1.1672666483087641,
+      "last_observed_market_timestamp": "2026-12-21T13:30:00-05:00",
+      "latest_pair_return": -0.08995177187032805,
+      "latest_z": -0.4938318823266138,
       "market_timestamp": "2026-11-18T15:30:00-05:00",
       "max_adverse_return": -0.1332243149168222,
       "max_favorable_return": 0.0,
-      "observation_count": 28,
+      "observation_count": 29,
       "observations": [
         {
           "market_timestamp": "2026-11-19T15:30:00-05:00",
@@ -22080,13 +22080,21 @@
           "price_b": 79.0250015258789,
           "spread": 253.01457330729752,
           "z": -1.1672666483087641
+        },
+        {
+          "market_timestamp": "2026-12-21T13:30:00-05:00",
+          "pair_return_net_est": -0.08995177187032805,
+          "price_a": 259.82501220703125,
+          "price_b": 79.15499877929688,
+          "spread": 258.0466716370355,
+          "z": -0.4938318823266138
         }
       ],
       "pair_key": "CI|CVS",
-      "resolution_reason": null,
-      "resolved_at_utc": null,
+      "resolution_reason": "abs(z) <= 0.5",
+      "resolved_at_utc": "2026-12-21T18:59:07.046143+00:00",
       "signal_id": "20261118T220137Z-CI-CVS-LONG",
-      "status": "OPEN",
+      "status": "CONVERGED",
       "stock_a": "CI",
       "stock_b": "CVS",
       "sub_industry": "Health Care Services"
@@ -22107,13 +22115,13 @@
       "entry_z_reported": -2.559102339343894,
       "half_life_days": 0.8266049732321216,
       "historical_sharpe": 1.4589719125319758,
-      "last_observed_market_timestamp": "2026-12-18T15:30:00-05:00",
-      "latest_pair_return": -0.09435736247119775,
-      "latest_z": -1.1479551914838972,
+      "last_observed_market_timestamp": "2026-12-21T13:30:00-05:00",
+      "latest_pair_return": -0.07826517344384876,
+      "latest_z": -0.4645972126075883,
       "market_timestamp": "2026-11-18T15:30:00-05:00",
       "max_adverse_return": -0.11799831669924989,
       "max_favorable_return": 0.0,
-      "observation_count": 28,
+      "observation_count": 29,
       "observations": [
         {
           "market_timestamp": "2026-11-19T15:30:00-05:00",
@@ -22338,13 +22346,21 @@
           "price_b": 380.55999755859375,
           "spread": 289.1433197580253,
           "z": -1.1479551914838972
+        },
+        {
+          "market_timestamp": "2026-12-21T13:30:00-05:00",
+          "pair_return_net_est": -0.07826517344384876,
+          "price_a": 259.82501220703125,
+          "price_b": 381.6099853515625,
+          "spread": 294.2731215611887,
+          "z": -0.4645972126075883
         }
       ],
       "pair_key": "CI|LH",
-      "resolution_reason": null,
-      "resolved_at_utc": null,
+      "resolution_reason": "abs(z) <= 0.5",
+      "resolved_at_utc": "2026-12-21T18:59:07.247609+00:00",
       "signal_id": "20261118T220138Z-CI-LH-LONG",
-      "status": "OPEN",
+      "status": "CONVERGED",
       "stock_a": "CI",
       "stock_b": "LH",
       "sub_industry": "Health Care Services"
@@ -22431,13 +22447,13 @@
       "entry_z_reported": 3.108494380373765,
       "half_life_days": 0.5177963366159232,
       "historical_sharpe": 0.8653613561672332,
-      "last_observed_market_timestamp": "2026-12-18T15:30:00-05:00",
-      "latest_pair_return": -0.04996029716590946,
-      "latest_z": 1.7178962005422298,
+      "last_observed_market_timestamp": "2026-12-21T13:30:00-05:00",
+      "latest_pair_return": -0.04048549352927295,
+      "latest_z": 1.1856411976805195,
       "market_timestamp": "2026-11-25T15:30:00-05:00",
       "max_adverse_return": -0.052264400543125075,
       "max_favorable_return": 0.0,
-      "observation_count": 22,
+      "observation_count": 23,
       "observations": [
         {
           "market_timestamp": "2026-11-27T12:30:00-05:00",
@@ -22614,6 +22630,14 @@
           "price_b": 197.17999267578125,
           "spread": 38.991869158697995,
           "z": 1.7178962005422298
+        },
+        {
+          "market_timestamp": "2026-12-21T13:30:00-05:00",
+          "pair_return_net_est": -0.04048549352927295,
+          "price_a": 145.13999938964844,
+          "price_b": 187.77999877929688,
+          "spread": 36.70972445974721,
+          "z": 1.1856411976805195
         }
       ],
       "pair_key": "KLAC|LRCX",
@@ -22805,13 +22829,13 @@
       "entry_z_reported": -3.543909792327323,
       "half_life_days": 1.5639063983796349,
       "historical_sharpe": 1.688396721272746,
-      "last_observed_market_timestamp": "2026-12-18T15:30:00-05:00",
-      "latest_pair_return": -0.0575923480152906,
-      "latest_z": -1.5281493017697216,
+      "last_observed_market_timestamp": "2026-12-21T13:30:00-05:00",
+      "latest_pair_return": -0.04331773196336175,
+      "latest_z": -0.9123306563150138,
       "market_timestamp": "2026-12-01T10:30:00-05:00",
       "max_adverse_return": -0.0575923480152906,
       "max_favorable_return": 0.0,
-      "observation_count": 18,
+      "observation_count": 19,
       "observations": [
         {
           "market_timestamp": "2026-12-01T15:30:00-05:00",
@@ -22956,6 +22980,14 @@
           "price_b": 47.189998626708984,
           "spread": 8.66527884032341,
           "z": -1.5281493017697216
+        },
+        {
+          "market_timestamp": "2026-12-21T13:30:00-05:00",
+          "pair_return_net_est": -0.04331773196336175,
+          "price_a": 29.981420516967773,
+          "price_b": 45.525001525878906,
+          "spread": 9.457331393097334,
+          "z": -0.9123306563150138
         }
       ],
       "pair_key": "GIS|MKC",
@@ -23147,13 +23179,13 @@
       "entry_z_reported": -2.4401908825352168,
       "half_life_days": 0.7845863152363295,
       "historical_sharpe": 1.5572288764130524,
-      "last_observed_market_timestamp": "2026-12-18T15:30:00-05:00",
-      "latest_pair_return": 0.0031683222097695692,
-      "latest_z": -0.6817857596368391,
+      "last_observed_market_timestamp": "2026-12-21T13:30:00-05:00",
+      "latest_pair_return": 0.00860952990015921,
+      "latest_z": -0.3090361800911205,
       "market_timestamp": "2026-12-11T15:30:00-05:00",
       "max_adverse_return": -0.023441158987323376,
-      "max_favorable_return": 0.0031683222097695692,
-      "observation_count": 7,
+      "max_favorable_return": 0.00860952990015921,
+      "observation_count": 8,
       "observations": [
         {
           "market_timestamp": "2026-12-14T15:30:00-05:00",
@@ -23210,13 +23242,21 @@
           "price_b": 271.760009765625,
           "spread": 499.6503517235594,
           "z": -0.6817857596368391
+        },
+        {
+          "market_timestamp": "2026-12-21T13:30:00-05:00",
+          "pair_return_net_est": 0.00860952990015921,
+          "price_a": 259.82501220703125,
+          "price_b": 269.1755065917969,
+          "spread": 502.35668963626983,
+          "z": -0.3090361800911205
         }
       ],
       "pair_key": "CI|DGX",
-      "resolution_reason": null,
-      "resolved_at_utc": null,
+      "resolution_reason": "abs(z) <= 0.5",
+      "resolved_at_utc": "2026-12-21T18:59:07.976374+00:00",
       "signal_id": "20261211T205822Z-CI-DGX-LONG",
-      "status": "OPEN",
+      "status": "CONVERGED",
       "stock_a": "CI",
       "stock_b": "DGX",
       "sub_industry": "Health Care Services"
@@ -23237,13 +23277,13 @@
       "entry_z_reported": -2.481894095815972,
       "half_life_days": 3.8495052367626523,
       "historical_sharpe": 1.2943273453385356,
-      "last_observed_market_timestamp": "2026-12-18T15:30:00-05:00",
-      "latest_pair_return": -0.014835617193432044,
-      "latest_z": -1.6216848879195362,
+      "last_observed_market_timestamp": "2026-12-21T13:30:00-05:00",
+      "latest_pair_return": -0.022262523759656542,
+      "latest_z": -1.6968778207145367,
       "market_timestamp": "2026-12-15T15:30:00-05:00",
       "max_adverse_return": -0.03410388715839837,
       "max_favorable_return": 0.0,
-      "observation_count": 5,
+      "observation_count": 6,
       "observations": [
         {
           "market_timestamp": "2026-12-16T15:30:00-05:00",
@@ -23284,6 +23324,14 @@
           "price_b": 272.8699951171875,
           "spread": 22.358069691730265,
           "z": -1.6216848879195362
+        },
+        {
+          "market_timestamp": "2026-12-21T13:30:00-05:00",
+          "pair_return_net_est": -0.022262523759656542,
+          "price_a": 46.97999954223633,
+          "price_b": 279.2699890136719,
+          "spread": 21.841986500382532,
+          "z": -1.6968778207145367
         }
       ],
       "pair_key": "EQT|TPL",
