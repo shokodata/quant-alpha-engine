@@ -22853,13 +22853,13 @@
       "entry_z_reported": -3.543909792327323,
       "half_life_days": 1.5639063983796349,
       "historical_sharpe": 1.688396721272746,
-      "last_observed_market_timestamp": "2026-12-24T12:30:00-05:00",
-      "latest_pair_return": -0.044753774697477634,
-      "latest_z": -0.7419516229725942,
+      "last_observed_market_timestamp": "2026-12-24T11:30:00-05:00",
+      "latest_pair_return": -0.04541638966941053,
+      "latest_z": -0.7932060907712684,
       "market_timestamp": "2026-12-01T10:30:00-05:00",
       "max_adverse_return": -0.0575923480152906,
       "max_favorable_return": 0.0,
-      "observation_count": 25,
+      "observation_count": 26,
       "observations": [
         {
           "market_timestamp": "2026-12-01T15:30:00-05:00",
@@ -23060,6 +23060,14 @@
           "price_b": 48.005001068115234,
           "spread": 9.377649998563765,
           "z": -0.7419516229725942
+        },
+        {
+          "market_timestamp": "2026-12-24T11:30:00-05:00",
+          "pair_return_net_est": -0.04541638966941053,
+          "price_a": 30.96500015258789,
+          "price_b": 47.96500015258789,
+          "spread": 9.340883624034571,
+          "z": -0.7932060907712684
         }
       ],
       "pair_key": "GIS|MKC",
@@ -23349,13 +23357,13 @@
       "entry_z_reported": -2.481894095815972,
       "half_life_days": 3.8495052367626523,
       "historical_sharpe": 1.2943273453385356,
-      "last_observed_market_timestamp": "2026-12-24T12:30:00-05:00",
-      "latest_pair_return": 0.0028078303205432134,
-      "latest_z": -0.5702995301222584,
+      "last_observed_market_timestamp": "2026-12-24T11:30:00-05:00",
+      "latest_pair_return": 0.0019384999886844537,
+      "latest_z": -0.6115745315190351,
       "market_timestamp": "2026-12-15T15:30:00-05:00",
       "max_adverse_return": -0.03410388715839837,
       "max_favorable_return": 0.0028078303205432134,
-      "observation_count": 12,
+      "observation_count": 13,
       "observations": [
         {
           "market_timestamp": "2026-12-16T15:30:00-05:00",
@@ -23452,6 +23460,14 @@
           "price_b": 279.5799865722656,
           "spread": 23.584083055194103,
           "z": -0.5702995301222584
+        },
+        {
+          "market_timestamp": "2026-12-24T11:30:00-05:00",
+          "pair_return_net_est": 0.0019384999886844537,
+          "price_a": 48.7400016784668,
+          "price_b": 280.1400146484375,
+          "spread": 23.523674758953867,
+          "z": -0.6115745315190351
         }
       ],
       "pair_key": "EQT|TPL",
