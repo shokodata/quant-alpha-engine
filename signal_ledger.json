@@ -22853,13 +22853,13 @@
       "entry_z_reported": -3.543909792327323,
       "half_life_days": 1.5639063983796349,
       "historical_sharpe": 1.688396721272746,
-      "last_observed_market_timestamp": "2026-12-24T11:30:00-05:00",
-      "latest_pair_return": -0.04541638966941053,
-      "latest_z": -0.7932060907712684,
+      "last_observed_market_timestamp": "2026-12-28T12:30:00-05:00",
+      "latest_pair_return": -0.03758539456433977,
+      "latest_z": -0.301343613002737,
       "market_timestamp": "2026-12-01T10:30:00-05:00",
       "max_adverse_return": -0.0575923480152906,
       "max_favorable_return": 0.0,
-      "observation_count": 26,
+      "observation_count": 27,
       "observations": [
         {
           "market_timestamp": "2026-12-01T15:30:00-05:00",
@@ -23068,13 +23068,21 @@
           "price_b": 47.96500015258789,
           "spread": 9.340883624034571,
           "z": -0.7932060907712684
+        },
+        {
+          "market_timestamp": "2026-12-28T12:30:00-05:00",
+          "pair_return_net_est": -0.03758539456433977,
+          "price_a": 31.464887619018555,
+          "price_b": 48.11000061035156,
+          "spread": 9.775400366283012,
+          "z": -0.301343613002737
         }
       ],
       "pair_key": "GIS|MKC",
-      "resolution_reason": null,
-      "resolved_at_utc": null,
+      "resolution_reason": "abs(z) <= 0.5",
+      "resolved_at_utc": "2026-12-28T17:51:05.375780+00:00",
       "signal_id": "20261201T161105Z-GIS-MKC-LONG",
-      "status": "OPEN",
+      "status": "CONVERGED",
       "stock_a": "GIS",
       "stock_b": "MKC",
       "sub_industry": "Packaged Foods & Meats"
@@ -23357,13 +23365,13 @@
       "entry_z_reported": -2.481894095815972,
       "half_life_days": 3.8495052367626523,
       "historical_sharpe": 1.2943273453385356,
-      "last_observed_market_timestamp": "2026-12-24T11:30:00-05:00",
-      "latest_pair_return": 0.0019384999886844537,
-      "latest_z": -0.6115745315190351,
+      "last_observed_market_timestamp": "2026-12-28T12:30:00-05:00",
+      "latest_pair_return": -0.013531482502512251,
+      "latest_z": -1.05865873855586,
       "market_timestamp": "2026-12-15T15:30:00-05:00",
       "max_adverse_return": -0.03410388715839837,
       "max_favorable_return": 0.0028078303205432134,
-      "observation_count": 13,
+      "observation_count": 14,
       "observations": [
         {
           "market_timestamp": "2026-12-16T15:30:00-05:00",
@@ -23468,6 +23476,14 @@
           "price_b": 280.1400146484375,
           "spread": 23.523674758953867,
           "z": -0.6115745315190351
+        },
+        {
+          "market_timestamp": "2026-12-28T12:30:00-05:00",
+          "pair_return_net_est": -0.013531482502512251,
+          "price_a": 47.529998779296875,
+          "price_b": 278.6400146484375,
+          "spread": 22.448691808386208,
+          "z": -1.05865873855586
         }
       ],
       "pair_key": "EQT|TPL",
