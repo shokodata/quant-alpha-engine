@@ -23365,13 +23365,13 @@
       "entry_z_reported": -2.481894095815972,
       "half_life_days": 3.8495052367626523,
       "historical_sharpe": 1.2943273453385356,
-      "last_observed_market_timestamp": "2026-12-29T15:30:00-05:00",
-      "latest_pair_return": -0.01618007602037936,
-      "latest_z": -0.9626740417118049,
+      "last_observed_market_timestamp": "2026-12-30T09:30:00-05:00",
+      "latest_pair_return": -0.0163864321717451,
+      "latest_z": -0.9544842631997569,
       "market_timestamp": "2026-12-15T15:30:00-05:00",
       "max_adverse_return": -0.03410388715839837,
       "max_favorable_return": 0.0028078303205432134,
-      "observation_count": 17,
+      "observation_count": 18,
       "observations": [
         {
           "market_timestamp": "2026-12-16T15:30:00-05:00",
@@ -23508,6 +23508,14 @@
           "price_b": 282.239990234375,
           "spread": 22.26464551897952,
           "z": -0.9626740417118049
+        },
+        {
+          "market_timestamp": "2026-12-30T09:30:00-05:00",
+          "pair_return_net_est": -0.0163864321717451,
+          "price_a": 47.47833251953125,
+          "price_b": 280.2699890136719,
+          "spread": 22.25030617860928,
+          "z": -0.9544842631997569
         }
       ],
       "pair_key": "EQT|TPL",
